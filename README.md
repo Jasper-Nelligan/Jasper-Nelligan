@@ -6,4 +6,4 @@ My current interest is in neural networks, where I've been researching optimizat
 
 I also have a keen interest in music programming!
 
-[Connect with me on LinkedIn!](https://www.linkedin.com/in/jasper-nelligan/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/jasper-nelligan/)
